@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Huwaibi Reinigung — Startseite | Nürnberg</title>
+  <meta name="description" content="Huwaibi Reinigung in Nürnberg — professionelle Haus- und Büroreinigung, ökologische Produkte & vertrauenswürdiger Service. Jetzt Termin buchen." />
+  <link rel="canonical" href="https://www.example.com/" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Structured data (LocalBusiness) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Huwaibi Reinigung",
+    "image": "https://images.unsplash.com/photo-1598300053861-4f0d94b8a1c9?q=80&w=1200&auto=format&fit=crop",
+    "telephone": "+4915112345678",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ostendstr. 240",
+      "addressLocality": "Nürnberg",
+      "postalCode": "90482",
+      "addressCountry": "DE"
+    },
+    "url": "https://www.example.com",
+    "priceRange": "€",
+    "openingHours": "Mo-Fr 08:00-18:00"
+  }
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Huwaibi</div>
+
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#" class="active">Startseite</a></li>
+          <li><a href="#services">Dienstleistungen</a></li>
+          <li><a href="#about">Über uns</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="#contact">Kontakt</a>
+        <button class="hamburger" id="hamburger" aria-label="Menü öffnen">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile nav (hidden on desktop) -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul>
+        <li><a href="#">Startseite</a></li>
+        <li><a href="#services">Dienstleistungen</a></li>
+        <li><a href="#about">Über uns</a></li>
+        <li><a href="#contact">Kontakt</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg" role="img" aria-label="Sauberes Wohnzimmer Hintergrund"></div>
+    <div class="container hero-inner">
+      <h1 class="hero-title">Huwaibi</h1>
+      <p class="hero-sub">Professionelle Haus- und Büroreinigung in Nürnberg — nachhaltig & zuverlässig</p>
+      <a href="#services" class="btn btn-primary">JETZT BUCHEN</a>
+    </div>
+
+    <!-- decorative wave SVG -->
+    <svg class="hero-wave" viewBox="0 0 1440 100" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,40 C240,120 480,0 720,40 C960,80 1200,20 1440,40 L1440 100 L0 100 Z" fill="#f1f9f6"/>
+    </svg>
+  </section>
+
+  <!-- Services filter -->
+  <main>
+    <section id="services" class="services-grid container">
+      <div class="services-top">
+        <h2>Unsere Dienstleistungen</h2>
+        <div class="filter-bar" role="tablist" aria-label="Dienstleistungsfilter">
+          <button class="filter-btn active" data-filter="all">Home</button>
+          <button class="filter-btn" data-filter="office">Office</button>
+          <button class="filter-btn" data-filter="eco">Eco Products</button>
+        </div>
+      </div>
+
+      <!-- Grid of service cards -->
+      <div class="grid" id="serviceGrid">
+        <!-- Card 1 -->
+        <article class="card service-item home">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop" alt="Wohnzimmerreinigung" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>Wohnungsreinigung</h3>
+            <p>Gründliche Reinigung für Wohnzimmer, Küche und Badezimmer. Flexible Termine & zuverlässiges Team.</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card service-item office">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1557800636-894a64c1696f?q=80&w=800&auto=format&fit=crop" alt="Büroreinigung" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>Büroreinigung</h3>
+            <p>Regelmäßige Büro- und Praxisreinigungen — diskret, pünktlich und professionell.</p>
+          </div>
+        </article>
+
+        <!-- Card 3 (eco highlighted) -->
+        <article class="card service-item eco highlighted">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1582719478174-4c3b5a9a6e6b?q=80&w=800&auto=format&fit=crop" alt="Ökologische Reinigungsprodukte" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>Ökologische Produkte</h3>
+            <p>Umweltfreundliche Reinigungsmittel für empfindliche Oberflächen und Allergiker geeignet.</p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card service-item home">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=800&auto=format&fit=crop" alt="Teppichreinigung" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>Teppich- & Polsterreinigung</h3>
+            <p>Schonende Verfahren zur Entfernung von Flecken und Gerüchen — für langanhaltende Frische.</p>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="card service-item office">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1599423300746-b62533397364?q=80&w=800&auto=format&fit=crop" alt="Fensterreinigung" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>Fenster & Fassaden</h3>
+            <p>Professionelle Außenreinigung für klare Sicht — auch für höhere Etagen.</p>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="card service-item eco">
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1581578011754-7a1e40b4f6d6?q=80&w=800&auto=format&fit=crop" alt="Spezialreinigung" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>Spezialreinigung</h3>
+            <p>Spezielle Behandlungen wie Graffitientfernung, Bauendreinigung und Desinfektion.</p>
+          </div>
+        </article>
+
+        <!-- More cards can be added similarly -->
+      </div>
+    </section>
+
+    <!-- Featured transformations -->
+    <section class="featured container">
+      <h2>Ausgewählte Transformationen</h2>
+      <div class="featured-row">
+        <div class="feat-item"><img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=800&auto=format&fit=crop" alt="Vorher Nachher 1" loading="lazy"><div class="overlay">+</div></div>
+        <div class="feat-item"><img src="https://images.unsplash.com/photo-1549187774-b4b4b1a3d2f9?q=80&w=800&auto=format&fit=crop" alt="Vorher Nachher 2" loading="lazy"><div class="overlay">RUSPOAUTS</div></div>
+        <div class="feat-item"><img src="https://images.unsplash.com/photo-1556909211-3a0b1da5f5c3?q=80&w=800&auto=format&fit=crop" alt="Vorher Nachher 3" loading="lazy"><div class="overlay">+</div></div>
+      </div>
+    </section>
+
+    <!-- Why choose -->
+    <section id="about" class="why container">
+      <h2>Warum Huwaibi wählen?</h2>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-icon" aria-hidden="true">🏠</div>
+          <h3>Sauberkeit</h3>
+          <p>Hohen Qualitätsstandards für ein gepflegtes Zuhause oder Büro.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon" aria-hidden="true">♻️</div>
+          <h3>Nachhaltigkeit</h3>
+          <p>Ökologische Produkte und ressourcenschonende Arbeitsmethoden.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon" aria-hidden="true">🤝</div>
+          <h3>Vertrauen</h3>
+          <p>Zuverlässige Teams mit geschultem Personal und klarer Kommunikation.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Huwaibi Reinigung</h4>
+        <p>Ostendstr. 240, 90482 Nürnberg</p>
+        <p>Tel: <a href="tel:+4915112345678">+49 151 12345678</a></p>
+        <p>E-Mail: <a href="mailto:info@huwaibi.de">info@huwaibi.de</a></p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Startseite</a></li>
+          <li><a href="#services">Dienstleistungen</a></li>
+          <li><a href="#about">Über uns</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Newsletter</h4>
+        <form class="newsletter" onsubmit="event.preventDefault(); alert('Danke — Anmeldung empfangen');">
+          <input type="email" placeholder="E-Mail" aria-label="E-Mail" required>
+          <button class="btn">Beitreten</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Huwaibi Reinigung — Alle Rechte vorbehalten.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/4915112345678" target="_blank" rel="noopener" class="whatsapp-fab" aria-label="WhatsApp Chat">
+    <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M12.04 3c-4.94 0-8.96 4.02-8.96 8.96 0 1.58.41 3.05 1.12 4.35L3 21l4.03-1.3c1.25.69 2.72 1.06 4.33 1.06 4.94 0 8.96-4.02 8.96-8.96S16.98 3 12.04 3zm3.65 13.06c-.2.56-1.17 1.07-1.6 1.14-.42.07-1.02.1-3.43-.96-3.04-1.32-5-4.44-5.16-4.66-.17-.22-1.02-1.25-1.02-2.39 0-1.14.6-1.71.82-1.93.22-.22.48-.28.65-.28.16 0 .34 0 .49 0 .16.01.36-.06.55.42.2.48.66 1.65.72 1.77.06.12.09.28.02.45-.07.17-.1.29-.2.42-.1.13-.21.28-.31.4-.1.12-.2.24-.01.46.19.22 1.33 2.15 2.86 3.42 1.98 1.57 2.79 1.77 3.02 1.97.23.2.38.17.52.1.14-.07 1-1 1.14-1.38.14-.38.14-.7.1-.77z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
